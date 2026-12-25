@@ -1,0 +1,19 @@
+PORTFOLIO DE DIEYNABA BA – GUIDE SIMPLE
+
+1) OUVRIR : dans Visual Studio Code, Fichier > Ouvrir le dossier, choisis ce dossier. Fais clic droit sur index.html > "Open with Live Server" (extension gratuite "Live Server"), ou double-clique sur index.html.
+
+2) TES COORDONNÉES : ouvre script.js, tout en haut (CONFIG). Remplace le numéro WhatsApp (ex. 221771234567), ton e-mail, et colle tes liens de réseaux (un lien vide = bouton masqué).
+
+3) MODIFIER LES TEXTES : ouvre index.html, repère le texte (Ctrl+F), change-le entre les balises, enregistre (Ctrl+S).
+
+4) AJOUTER UNE CRÉATION : copie l'image dans le bon dossier de assets/images/ (JPG ou PNG, 1200 px max, nom sans espace ni accent). Dans script.js, copie une ligne P("...") dans la liste "works", change le chemin, le titre, la catégorie (logos, packaging, affiches, social, depliants) et "orig" (création originale) ou "mise" (mise en situation).
+   Tes originaux restent dans ton PDF : le site utilise des copies.
+
+5) PUBLIER GRATUITEMENT (GitHub Pages) :
+   a. Crée un compte sur github.com.
+   b. Nouveau dépôt (New repository), nom : portfolio, en Public.
+   c. "uploading an existing file" : glisse TOUT le contenu du dossier (index.html, style.css, script.js, assets), puis "Commit changes".
+   d. Settings > Pages > Branch : main, dossier /(root) > Save.
+   e. Après 1 à 2 minutes, ton site est en ligne sur https://TON-PSEUDO.github.io/portfolio/
+   Alternative encore plus simple : Netlify Drop (app.netlify.com/drop), glisse le dossier.
+   Pour mettre à jour : renvoie les fichiers modifiés.

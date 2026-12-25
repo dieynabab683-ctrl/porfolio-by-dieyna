@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dieynaba Ba | Graphiste & webdesigner – Dakar</title>
+<meta name="description" content="Portfolio de Dieynaba Ba, graphiste et webdesigner débutante à Dakar : logos, packaging, affiches, flyers et dépliants.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;700;800&family=Playfair+Display:ital,wght@1,600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="nav">
+  <a href="#accueil" class="brand">Dieynaba<span>.</span></a>
+  <button class="burger" aria-label="Menu" aria-expanded="false">☰</button>
+  <nav id="menu">
+    <a href="#apropos">À propos</a><a href="#competences">Compétences</a><a href="#portfolio">Portfolio</a><a href="#services">Services</a><a href="#contact" class="cta">Contact</a>
+  </nav>
+</header>
+
+<main>
+<section id="accueil" class="hero">
+  <div class="blob b1"></div><div class="blob b2"></div>
+  <div class="hero-text">
+    <p class="kicker">Graphiste & webdesigner · Dakar, Sénégal</p>
+    <h1>Dieynaba <em>Ba</em></h1>
+    <p class="lead">Créer des idées, donner du sens aux images. Je conçois des identités visuelles, des packagings et des supports de communication colorés et cohérents.</p>
+    <div class="btns"><a href="#portfolio" class="btn">Découvrir mes projets</a><a href="#contact" class="btn ghost">Me contacter</a></div>
+  </div>
+  <div class="hero-art">
+    <img src="assets/images/affiches/run-marathon.jpg" alt="Affiche Run Marathon">
+    <img src="assets/images/affiches/teranga-cafe.jpg" alt="Affiche Teranga Café">
+    <img src="assets/images/affiches/festival-saint-louis.jpg" alt="Affiche Festival Culturel de Saint-Louis">
+  </div>
+</section>
+
+<section id="apropos" class="sec">
+  <h2>À propos</h2>
+  <div class="about">
+    <div>
+      <p>Bonjour, je suis designer graphique, passionnée par l’univers visuel et la communication. Je conçois des créations qui associent esthétique, créativité et stratégie.</p>
+      <p>J’explore l’identité visuelle, le branding, les affiches, le packaging, l’édition et la communication digitale. J’accorde une attention particulière à la typographie, aux couleurs, aux formes et à la composition.</p>
+      <p>Je débute : ce portfolio rassemble une sélection de mes projets et de mes expérimentations. Je cherche des clients, un stage ou un emploi pour continuer à progresser.</p>
+    </div>
+    <blockquote>« Une bonne idée devient une grande création lorsqu’elle est bien pensée et bien communiquée. »<cite>Ma vision</cite></blockquote>
+  </div>
+</section>
+
+<section id="competences" class="sec alt">
+  <h2>Compétences</h2>
+  <div class="skills">
+    <div class="skill"><img src="assets/images/logiciels/ps.png" alt="Photoshop"><b>Photoshop</b></div>
+    <div class="skill"><img src="assets/images/logiciels/ai.png" alt="Illustrator"><b>Illustrator</b></div>
+    <div class="skill"><img src="assets/images/logiciels/id.png" alt="InDesign"><b>InDesign</b></div>
+    <div class="skill"><img src="assets/images/logiciels/pr.png" alt="Premiere Pro"><b>Premiere Pro</b></div>
+  </div>
+  <p class="center">Web : <span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">WordPress</span></p>
+</section>
+
+<section id="portfolio" class="sec">
+  <h2>Portfolio</h2>
+  <div class="filters" id="fcat">
+    <button class="on" data-v="all">Tout</button><button data-v="logos">Logos & identité</button><button data-v="packaging">Packaging</button><button data-v="affiches">Affiches & flyers</button><button data-v="social">Réseaux sociaux</button><button data-v="depliants">Dépliants</button>
+  </div>
+  <div class="filters small" id="fkind">
+    <button class="on" data-v="all">Tout voir</button><button data-v="orig">Créations originales</button><button data-v="mise">Mises en situation</button>
+  </div>
+  <div class="grid" id="grid"></div>
+</section>
+
+<section id="services" class="sec alt">
+  <h2>Services</h2>
+  <div class="cards">
+    <article><span>◐</span><h3>Logos & identité visuelle</h3><p>Logo, déclinaisons, palette et typographie pour une marque cohérente.</p></article>
+    <article><span>▣</span><h3>Packaging</h3><p>Étiquettes, boîtes et emballages pensés pour le produit.</p></article>
+    <article><span>✦</span><h3>Affiches & flyers</h3><p>Supports d’événements, de promotions et de lancements.</p></article>
+    <article><span>◎</span><h3>Visuels réseaux sociaux</h3><p>Publications visuelles claires et attractives.</p></article>
+    <article><span>❏</span><h3>Dépliants & brochures</h3><p>Mise en page lisible pour présenter vos offres.</p></article>
+    <article><span>⌘</span><h3>Webdesign simple</h3><p>Pages en HTML, CSS ou WordPress.</p></article>
+  </div>
+</section>
+
+<section id="contact" class="sec">
+  <h2>Contact</h2>
+  <p class="center">Un projet, un stage, une opportunité ? Écrivons-nous.</p>
+  <div class="contact">
+    <div>
+      <p><b>Dieynaba Ba</b><br>Graphiste & webdesigner<br>Dakar, Sénégal</p>
+      <p><a id="mail" href="#"></a></p>
+      <a id="wa" class="btn wa" href="#" target="_blank" rel="noopener">Écrire sur WhatsApp</a>
+      <div id="socials" class="socials"></div>
+    </div>
+    <form id="form">
+      <input name="nom" placeholder="Votre nom" required>
+      <textarea name="msg" rows="4" placeholder="Votre message" required></textarea>
+      <button class="btn" type="submit">Envoyer par e-mail</button>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer><p>© <span id="yr"></span> Dieynaba Ba · Graphiste & webdesigner · Dakar, Sénégal</p><a href="#accueil">↑ Haut de page</a></footer>
+
+<div id="lb" class="lb" hidden>
+  <button class="x" aria-label="Fermer">×</button><button class="p" aria-label="Précédent">‹</button>
+  <figure><img alt=""><figcaption></figcaption></figure>
+  <button class="n" aria-label="Suivant">›</button>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
